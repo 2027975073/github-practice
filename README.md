@@ -36,3 +36,7 @@
 ```
 
 SSH 走 443 端口（`~/.ssh/config`）：`github.com` → `ssh.github.com:443`。
+
+## 更多内容
+
+- [关于这个仓库](about.md)
